@@ -1,0 +1,38 @@
+# OS artifacts
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*~
+
+# Environment
+.env
+.env.local
+*.pem
+
+# Node modules
+node_modules/
+.npm
+yarn.lock
+
+# Build output
+dist/
+build/
+lib/
+*.js
+*.js.map
+*.d.ts
+!src/**/*.d.ts
+
+# Logs
+*.log
+
+# Coverage
+coverage/
+.nyc_output/
+
+# TypeScript cache
+*.tsbuildinfo
